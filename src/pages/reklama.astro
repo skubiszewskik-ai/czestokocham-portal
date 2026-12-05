@@ -1,7 +1,7 @@
 ---
 import Page from '../components/Page.astro';
 import { SLOTS } from '../lib/slots';
-import { SITE } from '../lib/site';
+import { ADS_OPERATOR, SITE } from '../lib/site';
 const mail = `mailto:${SITE.email}?subject=${encodeURIComponent('Reklama w serwisie Częstokocham')}`;
 ---
 <Page title="Reklama" lede="Dotrzyj do mieszkańców Częstochowy i powiatu." description="Formaty i wymiary banerów reklamowych w serwisie Częstokocham.">
@@ -19,4 +19,5 @@ const mail = `mailto:${SITE.email}?subject=${encodeURIComponent('Reklama w serwi
   <p>Publikujemy też artykuły sponsorowane oraz posty na naszym profilu na Facebooku. Materiały sponsorowane są zawsze oznaczone.</p>
   <h2>Zapytaj o termin</h2>
   <p><a href={mail}>{SITE.email}</a> · <a href={`tel:+48${SITE.phone.replace(/\s/g, '')}`}>{SITE.phone}</a></p>
+  <p>Reklamę w serwisie sprzedaje i fakturuje {ADS_OPERATOR.name} ({ADS_OPERATOR.brand}), {ADS_OPERATOR.address}, NIP {ADS_OPERATOR.nip}, w porozumieniu ze Stowarzyszeniem Częstokocham.</p>
 </Page>
