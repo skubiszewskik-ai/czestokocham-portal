@@ -2,7 +2,7 @@ export const SITE = {
   name: 'Częstokocham',
   tagline: 'Wiadomości z Częstochowy i powiatu',
   description:
-    'Częstokocham – portal informacyjny Częstochowy i powiatu częstochowskiego. Wiadomości z miasta, powiatu, kraju i sport.',
+    'Częstokocham – lokalny serwis Stowarzyszenia Częstokocham o Częstochowie i powiecie częstochowskim. Wiadomości z miasta, powiatu, kraju i sport.',
   email: 'czestokocham@gmail.com',
   phone: '884 971 219',
   facebook: 'https://www.facebook.com/czestokocham',
@@ -16,7 +16,7 @@ export const SITE = {
   verify: { google: 'Fb6sonUQRDLNCAFxtcLdnHXGSvFEAOG2NDQZMMPJZQE', bing: '' },
 };
 
-// Wydawca portalu – stowarzyszenie zwykłe (dane z rejestru REGON; nazwiska uzupełnić po stronie stowarzyszenia)
+// Kto prowadzi serwis – stowarzyszenie zwykłe (dane z rejestru REGON; nazwiska uzupełnić po stronie stowarzyszenia)
 export const PUBLISHER = {
   name: 'Stowarzyszenie Częstokocham',
   kind: 'stowarzyszenie zwykłe',
@@ -25,7 +25,7 @@ export const PUBLISHER = {
   nip: '5732874304',
   regon: '365739159',
   representative: '', // przedstawiciel stowarzyszenia (imię i nazwisko)
-  editorInChief: '', // redaktor naczelny (wymaga tego prawo prasowe)
+  editorInChief: '', // osoba odpowiedzialna za treści (imię i nazwisko); po rejestracji tytułu – redaktor naczelny
 };
 export const PUBLISHER_ADDRESS = `${PUBLISHER.street}, ${PUBLISHER.city}`;
 
