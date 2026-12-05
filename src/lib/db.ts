@@ -64,7 +64,7 @@ function normArticle(id: string, d: any): Article {
     category: d.category || 'miasto',
     cover: d.cover || null,
     gallery: d.gallery || [],
-    author: d.author || 'Redakcja',
+    author: !d.author || d.author === 'Redakcja' ? 'Częstokocham' : d.author,
     photoCredit: d.photoCredit || null,
     source: d.source?.name ? d.source : null,
     status: d.status || 'draft',

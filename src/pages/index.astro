@@ -42,7 +42,7 @@ const GMINY = ['Blachownia', 'Koniecpol', 'Olsztyn', 'Mstów', 'Konopiska', 'Poc
 
 const jsonld = {
   '@context': 'https://schema.org',
-  '@type': 'NewsMediaOrganization',
+  '@type': 'Organization',
   name: SITE.name,
   url: Astro.site?.toString(),
   logo: new URL('/logo.svg', Astro.site).toString(),
@@ -216,7 +216,7 @@ const mail = `mailto:${SITE.email}?subject=${encodeURIComponent('Temat dla Częs
         <h2 class="head" id="h-cta">Masz temat z Częstochowy?</h2>
         <p class="lead">Coś się dzieje na Twojej ulicy, w szkole albo na osiedlu? Napisz do nas – zdjęcia i filmy mile widziane. Odpisujemy codziennie.</p>
         <div class="cta-btns">
-          <a class="btn white" href={mail}><Icon name="mail" /> Napisz do redakcji</a>
+          <a class="btn white" href={mail}><Icon name="mail" /> Napisz do nas</a>
           <a class="btn cta-fb" href={SITE.facebook} target="_blank" rel="noopener"><Icon name="facebook" /> Facebook</a>
         </div>
       </div>

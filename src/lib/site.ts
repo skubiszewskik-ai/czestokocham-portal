@@ -2,7 +2,7 @@ export const SITE = {
   name: 'Częstokocham',
   tagline: 'Wiadomości z Częstochowy i powiatu',
   description:
-    'Częstokocham – portal informacyjny Częstochowy i powiatu częstochowskiego. Wiadomości z miasta, powiatu, kraju i sport.',
+    'Częstokocham – lokalny serwis Stowarzyszenia Częstokocham o Częstochowie i powiecie częstochowskim. Wiadomości z miasta, powiatu, kraju i sport.',
   email: 'czestokocham@gmail.com',
   phone: '884 971 219',
   facebook: 'https://www.facebook.com/czestokocham',
@@ -16,7 +16,7 @@ export const SITE = {
   verify: { google: 'Fb6sonUQRDLNCAFxtcLdnHXGSvFEAOG2NDQZMMPJZQE', bing: '' },
 };
 
-// Wydawca portalu – stowarzyszenie zwykłe (dane z rejestru REGON; nazwiska uzupełnić po stronie stowarzyszenia)
+// Kto prowadzi serwis – stowarzyszenie zwykłe (dane z rejestru REGON; nazwiska uzupełnić po stronie stowarzyszenia)
 export const PUBLISHER = {
   name: 'Stowarzyszenie Częstokocham',
   kind: 'stowarzyszenie zwykłe',
@@ -25,9 +25,18 @@ export const PUBLISHER = {
   nip: '5732874304',
   regon: '365739159',
   representative: '', // przedstawiciel stowarzyszenia (imię i nazwisko)
-  editorInChief: '', // redaktor naczelny (wymaga tego prawo prasowe)
+  editorInChief: '', // osoba odpowiedzialna za treści (imię i nazwisko); po rejestracji tytułu – redaktor naczelny
 };
 export const PUBLISHER_ADDRESS = `${PUBLISHER.street}, ${PUBLISHER.city}`;
+
+// Konto Google AdSense serwisu należy do firmy Skubi Project (nie do stowarzyszenia)
+export const ADS_OPERATOR = {
+  name: 'AK Group – Kamil Skubiszewski',
+  brand: 'Skubi Project',
+  address: 'ul. Pawła Jasienicy 2 lok. 14, 42-207 Częstochowa',
+  nip: '9492256795',
+  regon: '522924467',
+};
 
 export const CATEGORIES = {
   miasto: { name: 'Miasto', title: 'Częstochowa', color: '#e3141b', lede: 'Co się dzieje w Częstochowie: urząd, inwestycje, drogi, kultura i ludzie.' },
