@@ -1,6 +1,6 @@
 ---
 import Page from '../components/Page.astro';
-import { PUBLISHER, PUBLISHER_ADDRESS, SITE } from '../lib/site';
+import { ADS_OPERATOR, PUBLISHER, PUBLISHER_ADDRESS, SITE } from '../lib/site';
 const UPDATED = '5 grudnia 2026 r.';
 const mail = `mailto:${SITE.email}`;
 ---
@@ -47,7 +47,7 @@ const mail = `mailto:${SITE.email}`;
   </ol>
 
   <h2>§ 7. Jak powstają teksty</h2>
-  <p>Teksty przygotowuje zespół serwisu. Część wiadomości opracowujemy z pomocą narzędzi sztucznej inteligencji na podstawie komunikatów instytucji i informacji z innych mediów. Każdy taki materiał przed publikacją sprawdza i zatwierdza osoba z naszego zespołu, a Stowarzyszenie odpowiada za jego treść. Ilustracje wygenerowane przez AI są podpisane.</p>
+  <p>Większość wiadomości przygotowujemy z pomocą sztucznej inteligencji, na podstawie komunikatów instytucji i informacji z innych mediów. Część z nich system AI sprawdza ze źródłem i publikuje automatycznie. Każdy tekst przygotowany z pomocą AI ma pod treścią oznaczenie „Tekst przygotowany z pomocą sztucznej inteligencji”, a ilustracje wygenerowane przez AI są podpisane. Za treść serwisu odpowiada Stowarzyszenie, a błędy można zgłaszać zgodnie z § 8.</p>
 
   <h2>§ 8. Sprostowania i korekty</h2>
   <ol>
@@ -60,6 +60,7 @@ const mail = `mailto:${SITE.email}`;
   <h2>§ 9. Reklamy</h2>
   <ol>
     <li>Reklamy w serwisie są oznaczone. Za treść reklamy odpowiada reklamodawca.</li>
+    <li>Reklamy Google AdSense wyświetla w serwisie, w porozumieniu ze Stowarzyszeniem, firma {ADS_OPERATOR.name} ({ADS_OPERATOR.brand}), {ADS_OPERATOR.address}, NIP {ADS_OPERATOR.nip}, REGON {ADS_OPERATOR.regon}. To ona jest stroną umowy z Google.</li>
     <li>Warunki publikacji reklam ustalamy indywidualnie – szczegóły na stronie <a href="/reklama">Reklama</a>.</li>
   </ol>
 

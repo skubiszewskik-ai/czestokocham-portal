@@ -1,6 +1,6 @@
 ---
 import Page from '../components/Page.astro';
-import { PUBLISHER, PUBLISHER_ADDRESS, SITE } from '../lib/site';
+import { ADS_OPERATOR, PUBLISHER, PUBLISHER_ADDRESS, SITE } from '../lib/site';
 const UPDATED = '5 grudnia 2026 r.';
 const mail = `mailto:${SITE.email}`;
 ---
@@ -10,6 +10,7 @@ const mail = `mailto:${SITE.email}`;
   <h2>1. Administrator danych</h2>
   <p>Administratorem danych jest <strong>{PUBLISHER.name}</strong> – {PUBLISHER.kind} z siedzibą pod adresem {PUBLISHER_ADDRESS}, NIP {PUBLISHER.nip}, REGON {PUBLISHER.regon}{PUBLISHER.representative && <>, reprezentowane przez przedstawiciela: {PUBLISHER.representative}</>}.</p>
   <p>Kontakt w sprawach danych osobowych: <a href={mail}>{SITE.email}</a>, tel. {SITE.phone}, albo listownie na adres siedziby. Nie wyznaczyliśmy inspektora ochrony danych – nie mamy takiego obowiązku.</p>
+  <p>Wyjątek: reklamy Google AdSense wyświetla w serwisie firma <strong>{ADS_OPERATOR.name}</strong> ({ADS_OPERATOR.brand}), {ADS_OPERATOR.address}, NIP {ADS_OPERATOR.nip}, REGON {ADS_OPERATOR.regon}. To ona jest stroną umowy z Google i administratorem danych zbieranych na potrzeby tych reklam (razem z Google). Kontakt w tej sprawie: <a href={mail}>{SITE.email}</a>.</p>
 
   <h2>2. Jakie dane, w jakim celu i na jakiej podstawie</h2>
   <table>
@@ -20,7 +21,7 @@ const mail = `mailto:${SITE.email}`;
       <tr><td>Zamówienie reklamy</td><td>dane osoby kontaktowej i firmy, dane do rozliczeń</td><td>zawarcie i wykonanie umowy (art. 6 ust. 1 lit. b RODO), obowiązki podatkowe i rachunkowe (art. 6 ust. 1 lit. c RODO)</td><td>przez czas umowy, a potem przez okres wymagany przepisami podatkowymi (zwykle 5 lat)</td></tr>
       <tr><td>Prośba o sprostowanie lub korektę artykułu</td><td>dane osoby zgłaszającej i treść prośby</td><td>rozpatrzenie prośby i ewentualna korekta – nasz prawnie uzasadniony interes w rzetelności publikacji (art. 6 ust. 1 lit. f RODO)</td><td>do 3 lat od rozpatrzenia</td></tr>
       <tr><td>Rozmowa z Asystentem Częstokocham (czat AI)</td><td>treść zadawanych pytań, adres IP (tylko do ograniczania liczby zapytań)</td><td>udzielenie odpowiedzi na pytanie użytkownika (art. 6 ust. 1 lit. b RODO) i zapewnienie bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO)</td><td>treść rozmowy nie jest przez nas zapisywana; w Twojej przeglądarce pamiętana jest do zamknięcia karty</td></tr>
-      <tr><td>Reklamy i statystyki Google (jeśli są włączone)</td><td>identyfikatory plików cookies, adres IP, informacje o urządzeniu i odwiedzanych stronach</td><td>wyświetlanie reklam i mierzenie oglądalności – wyłącznie po Twojej zgodzie (art. 6 ust. 1 lit. a RODO); zgodę możesz w każdej chwili wycofać</td><td>do wycofania zgody lub wygaśnięcia pliku cookie</td></tr>
+      <tr><td>Reklamy i statystyki Google (jeśli są włączone)</td><td>identyfikatory plików cookies, adres IP, informacje o urządzeniu i odwiedzanych stronach</td><td>wyświetlanie reklam (administrator: {ADS_OPERATOR.name}, zob. pkt 1) i mierzenie oglądalności – wyłącznie po Twojej zgodzie (art. 6 ust. 1 lit. a RODO); zgodę możesz w każdej chwili wycofać</td><td>do wycofania zgody lub wygaśnięcia pliku cookie</td></tr>
     </tbody>
   </table>
   <p>Podanie danych jest dobrowolne. Bez adresu e-mail lub telefonu nie odpowiemy jednak na wiadomość. Nie podejmujemy wobec Ciebie decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu.</p>
@@ -30,7 +31,7 @@ const mail = `mailto:${SITE.email}`;
 
   <h2>4. Komu przekazujemy dane</h2>
   <ul>
-    <li><strong>Google Ireland Limited</strong> i <strong>Google LLC</strong> – hosting strony i bazy danych (Firebase), poczta e-mail stowarzyszenia oraz – jeśli są włączone – reklamy Google AdSense i statystyki Google Analytics.</li>
+    <li><strong>Google Ireland Limited</strong> i <strong>Google LLC</strong> – hosting strony i bazy danych (Firebase), poczta e-mail stowarzyszenia oraz – jeśli są włączone – statystyki Google Analytics. Reklamy Google AdSense działają na koncie firmy {ADS_OPERATOR.name} (pkt 1).</li>
     <li><strong>Cloudflare, Inc.</strong>, <strong>Groq, Inc.</strong> i <strong>Google</strong> – obsługa Asystenta Częstokocham: pytania zadane w czacie przechodzą przez serwer Cloudflare do modelu AI (Groq lub Google Gemini), który przygotowuje odpowiedź. Nie wpisuj w czacie danych osobowych ani poufnych. Pytania zadawane głosem zamienia na tekst Twoja przeglądarka (np. Chrome korzysta z usług Google, Safari – Apple); odczyt odpowiedzi na głos odbywa się w przeglądarce.</li>
     <li>Firmy obsługujące księgowość stowarzyszenia – tylko w zakresie rozliczeń z reklamodawcami.</li>
     <li>Organy publiczne – tylko gdy wymaga tego prawo.</li>

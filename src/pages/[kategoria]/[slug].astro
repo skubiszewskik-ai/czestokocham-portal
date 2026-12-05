@@ -94,6 +94,8 @@ const creditLabel = credit && (/^(ilustracja|grafika)/i.test(credit) ? credit : 
       {bodyB && <div class="inline-ad"><AdSlot slot="article-inline" ads={ads} settings={settings} /></div>}
       {bodyB && <div class="body" set:html={bodyB} />}
 
+      <p class="ai-note"><Icon name="bolt" class="i-inline" /> Tekst przygotowany z pomocą sztucznej inteligencji.</p>
+
       <AskArticle path={articleUrl(article)} title={article.title} />
 
       {cover && <Gallery images={[cover, ...article.gallery]} credit={creditLabel} title={article.title} />}
@@ -188,6 +190,8 @@ const creditLabel = credit && (/^(ilustracja|grafika)/i.test(credit) ? credit : 
   .body :global(figure.video) { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-md); overflow: hidden; background: var(--ink); }
   .body :global(figure.video iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .inline-ad { margin: 12px 0 36px; max-width: 750px; }
+  .ai-note { margin-top: 28px; font-size: 13px; color: var(--ink-soft); }
+  .ai-note :global(svg) { width: 14px; height: 14px; vertical-align: -2px; }
   .source { display: flex; align-items: center; gap: 14px; margin-top: 40px; padding: 18px 22px; background: var(--paper); border-radius: var(--r-md); font-weight: 600; }
   .src-ic { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; background: #fff; color: var(--red-ink); flex: none; }
   .source a { color: var(--red-ink); text-decoration: underline; text-underline-offset: 3px; }

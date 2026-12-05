@@ -29,6 +29,15 @@ export const PUBLISHER = {
 };
 export const PUBLISHER_ADDRESS = `${PUBLISHER.street}, ${PUBLISHER.city}`;
 
+// Konto Google AdSense serwisu należy do firmy Skubi Project (nie do stowarzyszenia)
+export const ADS_OPERATOR = {
+  name: 'AK Group – Kamil Skubiszewski',
+  brand: 'Skubi Project',
+  address: 'ul. Pawła Jasienicy 2 lok. 14, 42-207 Częstochowa',
+  nip: '9492256795',
+  regon: '522924467',
+};
+
 export const CATEGORIES = {
   miasto: { name: 'Miasto', title: 'Częstochowa', color: '#e3141b', lede: 'Co się dzieje w Częstochowie: urząd, inwestycje, drogi, kultura i ludzie.' },
   powiat: { name: 'Powiat', title: 'Powiat częstochowski', color: '#0b7a54', lede: 'Wiadomości z gmin powiatu: od Blachowni po Koniecpol.' },
