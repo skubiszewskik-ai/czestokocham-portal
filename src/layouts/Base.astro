@@ -56,6 +56,9 @@ const adsense = settings.adsenseEnabled && settings.adsenseClient ? settings.ads
     <meta name="twitter:card" content="summary_large_image" />
     {adsense && <meta name="google-adsense-account" content={adsense} />}
     {adsense && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense}`} crossorigin="anonymous"></script>}
+    {/* komunikat Google dla czytelników z adblockiem (AdSense → Prywatność i wiadomości → Przywracanie zablokowanych reklam) */}
+    {adsense && <script is:inline async src={`https://fundingchoicesmessages.google.com/i/${adsense.replace(/^ca-/, '')}?ers=1`}></script>}
+    {adsense && <script is:inline>(function () { function signalGooglefcPresent() { if (!window.frames['googlefcPresent']) { if (document.body) { var f = document.createElement('iframe'); f.style = 'width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;'; f.style.display = 'none'; f.name = 'googlefcPresent'; document.body.appendChild(f); } else { setTimeout(signalGooglefcPresent, 0); } } } signalGooglefcPresent(); })();</script>}
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
     <script is:inline>document.documentElement.classList.add('js')</script>
   </head>
